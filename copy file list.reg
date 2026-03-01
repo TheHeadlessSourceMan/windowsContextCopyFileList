@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\CopyFileList]
+@="Copy file list to clipboard"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\CopyFileList\command]
+@="cmd.exe /c dir /b | clip"
+
+[HKEY_CLASSES_ROOT\Directory\shell\CopyFileList]
+@="Copy file list to clipboard"
+
+[HKEY_CLASSES_ROOT\Directory\shell\CopyFileList\command]
+@="cmd.exe /c dir /b | clip"
